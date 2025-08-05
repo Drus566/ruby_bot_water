@@ -1,0 +1,24 @@
+# Исключить временные файлы Ruby и Bundler
+/.bundle/
+/log/
+/tmp/
+/*.gem
+/public/system
+/public/uploads
+
+# Исключить локальные настройки среды разработки и IDE
+/.vscode/
+/.idea/
+/*.swp
+
+# Исключить по умолчанию
+*.swp
+*.swo
+
+config/
+
+# Исключить установленные зависимости (если не в git)
+/vendor/bundle/
+/vendor/cache/
+
+*.sqlite3
